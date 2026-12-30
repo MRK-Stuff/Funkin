@@ -180,7 +180,7 @@
     {
       "name": "lime",
       "type": "git",
-      "ref": "35537d01ce334a4d5b27802e9e393f2b806e7356",
+      "ref": "85273538e0c9e9273d7830c232d62e78be8d7439",
       "url": "https://github.com/MRK-Stuff/lime"
     },
     {
@@ -192,7 +192,7 @@
     {
       "name": "openfl",
       "type": "git",
-      "ref": "ffb19fe2e60650d6c4d672bf4f1773b06ff80395",
+      "ref": "c8c205657007da6a4556707351806367f590b57e",
       "url": "https://github.com/FunkinCrew/openfl"
     },
     {
