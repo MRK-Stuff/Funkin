@@ -35,7 +35,9 @@ jobs:
           pushd .haxelib/hxcpp/git/tools/hxcpp && haxe compile.hxml && popd
 
       - name: Rebuild Lime
-        run: haxelib run lime rebuild windows -arm64 -release
+        run: |
+          haxelib run lime rebuild windows -64 -release
+          haxelib run lime rebuild windows -arm64 -release
 
       - name: Compile
         run: haxelib run lime build windows -arm64 -release
