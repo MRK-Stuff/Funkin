@@ -33,8 +33,8 @@ jobs:
           haxelib --global fixrepo
           haxelib --global list
           pushd .haxelib/hxcpp/git/tools/hxcpp && haxe compile.hxml && popd
-          pushd .haxelib/lime/tools && haxe tools.hxml && popd
-          pushd .haxelib/lime && haxe run.hxml && popd
+          pushd .haxelib/lime/git/tools && haxe tools.hxml && popd
+          pushd .haxelib/lime/git && haxe run.hxml && popd
 
       - name: Rebuild Lime
         run: haxelib run lime rebuild windows -arm64 -release
