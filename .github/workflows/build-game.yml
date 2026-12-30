@@ -27,7 +27,7 @@ jobs:
 
       - name: Setup hmm and libraries
         run: |
-          haxelib --global git haxelib https://github.com/FunkinCrew/haxelib.git
+          haxelib --global git haxelib https://github.com/FuroYT/haxelib.git
           haxelib --global git hmm  https://github.com/FunkinCrew/hmm.git
           haxelib --global run hmm install -q
           haxelib --global fixrepo
