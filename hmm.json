@@ -180,8 +180,8 @@
     {
       "name": "lime",
       "type": "git",
-      "ref": "0cdce151aad7aa78688a5de749aabbd43fb1cccd",
-      "url": "https://github.com/FunkinCrew/lime"
+      "ref": "master",
+      "url": "https://github.com/MRK-Stuff/lime"
     },
     {
       "name": "newgrounds",
