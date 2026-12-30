@@ -47,6 +47,6 @@ class ClipboardUtil
    */
   public static function setClipboard(text:String):String
   {
-    return lime.system.Clipboard.text = text;
+    return lime.system.Clipboard.setText(text);
   }
 }
