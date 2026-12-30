@@ -8,7 +8,7 @@ env:
   HAXE_VER: 4.3.7
 
 jobs:
-  Android:
+  Windows:
     name: Build Windows
     runs-on: windows-11-arm
     steps:
