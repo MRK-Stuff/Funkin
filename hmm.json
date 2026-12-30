@@ -180,7 +180,7 @@
     {
       "name": "lime",
       "type": "git",
-      "ref": "master",
+      "ref": "35537d01ce334a4d5b27802e9e393f2b806e7356",
       "url": "https://github.com/MRK-Stuff/lime"
     },
     {
