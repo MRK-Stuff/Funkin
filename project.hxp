@@ -1620,7 +1620,7 @@ class Project extends HXProject
       addHaxelib('hxcpp-debug-server'); // VSCode debug support
     }
 
-    if (!this.architectures.contains(Architecture.ARM64) || FEATURE_VIDEO_PLAYBACK.isEnabled(this))
+    if (!this.architectures.contains(Architecture.ARM64) && FEATURE_VIDEO_PLAYBACK.isEnabled(this))
     {
       addHaxelib('hxvlc'); // Video playback
     }
