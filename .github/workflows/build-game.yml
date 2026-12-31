@@ -37,7 +37,7 @@ jobs:
           pushd .haxelib/lime/git && haxe run.hxml && popd
 
       - name: Rebuild Lime
-        run: haxelib run lime rebuild windows -release
+        run: haxelib run lime rebuild windows -release -mingw
 
       - name: Compile
         run: haxelib run lime build windows -release -mingw
