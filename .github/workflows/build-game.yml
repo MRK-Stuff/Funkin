@@ -37,10 +37,10 @@ jobs:
           pushd .haxelib/lime/git && haxe run.hxml && popd
 
       - name: Rebuild Lime
-        run: haxelib run lime rebuild windows -Dmingw -D MINGW_ROOT=C:\mingw64 -release
+        run: haxelib run lime rebuild windows -release
 
       - name: Compile
-        run: haxelib run lime build windows -Dmingw -D MINGW_ROOT=C:\mingw64 -release
+        run: haxelib run lime build windows -release
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v7
