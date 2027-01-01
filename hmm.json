@@ -15,7 +15,7 @@
     {
       "name": "extension-admob",
       "type": "git",
-      "ref": "049257701e4d59ee033a974bd13a45a19a467249",
+      "ref": "bf76a223a38bf7d49d1dafb5a511f1b589a22349",
       "url": "https://github.com/FunkinCrew/extension-admob"
     },
     {
@@ -49,19 +49,19 @@
     {
       "name": "extension-iarcore",
       "type": "git",
-      "ref": "a78e49fe69feecef9abcdbcfd08ccc510ed00c6c",
+      "ref": "33875e71afc0e5a047e58b76f57d11ebb77c967e",
       "url": "https://github.com/LimeExtensions/extension-iarcore"
     },
     {
       "name": "extension-webviewcore",
       "type": "git",
-      "ref": "82f84ca88261dbdeca9a5276c594dac5209886ca",
+      "ref": "9f8801f32c6beaa017de70e12107aad355000d37",
       "url": "https://github.com/LimeExtensions/extension-webviewcore"
     },
     {
       "name": "flixel",
       "type": "git",
-      "ref": "85273538e0c9e9273d7830c232d62e78be8d7439",
+      "ref": "94847f24a22a25edd59127d40f01dca3fd74f288",
       "url": "https://github.com/FunkinCrew/flixel"
     },
     {
@@ -73,7 +73,7 @@
     {
       "name": "flixel-animate",
       "type": "git",
-      "ref": "f3f211c82187c17d19492cc4ad1c287cbd05840e",
+      "ref": "9e8f97c54125e41297ecb31bdacee287e564d5b0",
       "url": "https://github.com/FunkinCrew/flixel-animate"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "hxcpp",
       "type": "git",
-      "ref": "8937d1d0ce3758c73f5783b7c7bdcd04f83399f1",
+      "ref": "4e1becca76f17791af261b0fa7131b1ecbac2711",
       "url": "https://github.com/FunkinCrew/hxcpp"
     },
     {
@@ -180,8 +180,8 @@
     {
       "name": "lime",
       "type": "git",
-      "ref": "89eb1ef7ea0da8537546664f9cee4c29e3381b2e",
-      "url": "https://github.com/MRK-Stuff/lime"
+      "ref": "27c9e93b4ff71d18c4baaf3fbebb014428fa20d2",
+      "url": "https://github.com/FunkinCrew/lime"
     },
     {
       "name": "newgrounds",
@@ -192,7 +192,7 @@
     {
       "name": "openfl",
       "type": "git",
-      "ref": "c8c205657007da6a4556707351806367f590b57e",
+      "ref": "ffb19fe2e60650d6c4d672bf4f1773b06ff80395",
       "url": "https://github.com/FunkinCrew/openfl"
     },
     {
